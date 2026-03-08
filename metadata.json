@@ -1,0 +1,5 @@
+{
+  "name": "NotifyAdmin",
+  "description": "A backend admin dashboard for sending broadcast and targeted in-app notifications to users.",
+  "requestFramePermissions": []
+}
